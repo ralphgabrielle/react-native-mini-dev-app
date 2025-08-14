@@ -21,4 +21,4 @@ proguard/
 local.properties
 
 .gradle/
-node_modules/
+node_modules/*
