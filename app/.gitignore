@@ -22,3 +22,6 @@ local.properties
 
 .gradle/
 node_modules/*
+
+# Exclude main assets
+android/app/src/main/assets/
