@@ -73,8 +73,6 @@ react {
     reactNativeDir.set(file("${rootDir}/node_modules/react-native"))
     cliFile.set(file("${rootDir}/node_modules/react-native/cli.js"))
     nodeExecutableAndArgs.set(listOf("/Users/rorden/.nvm/versions/node/v22.18.0/bin/node"))
-
-    cliFile.setAuto
 }
 
 
