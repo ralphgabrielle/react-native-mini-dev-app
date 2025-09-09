@@ -28,16 +28,15 @@ class MainActivity : ReactActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        val bundleName = "main.jsbundle"
-        val destDir = File(this.filesDir, "assets")
-        val destFile = File(destDir, bundleName)
+        val bundlePath = intent.getStringExtra("bundle_path")
+        val jsBundleFile = bundlePath ?: "" //assets://main.jsbundle
 
         reactInstanceManager = ReactInstanceManager.builder()
             .setApplication(application)
             .setCurrentActivity(this) // Load from assets (packaged in APK)
-            // .setBundleAssetName("main.jsbundle")
+            // .setBundleAssetName("testmain.jsbundle")
             // OR load from local file (OTA bundle)
-            .setJSBundleFile("assets://main.jsbundle")
+            .setJSBundleFile(jsBundleFile)
 //            .setJSMainModulePath("index") // For dev mode
             .addPackage(MainReactPackage())
             .addPackage(AsyncStoragePackage())

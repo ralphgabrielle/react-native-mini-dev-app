@@ -38,11 +38,11 @@ class ProjectApplication : Application(), ReactApplication {
         * */
 
         override fun getJSBundleFile(): String? {
-            return "assets://main.jsbundle"
+            return "assets://testmain.jsbundle"
         }
 
 //        override fun getJSBundleFile(): String? {
-//            return "assets/main.jsbundle"
+//            return "assets/testmain.jsbundle"
 //        }
 
     }
